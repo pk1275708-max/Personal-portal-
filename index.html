@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create and preview your personal portfolio website.">
+  <title>MyPortfolio — Personal Portfolio Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">P</span> Portfolia</a>
+    <div class="top-actions">
+      <span class="saved" id="saveStatus">Saved on this device</span>
+      <button class="btn btn-outline" id="resetBtn">Reset</button>
+      <button class="btn btn-primary" id="downloadBtn">Download portfolio</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="editor">
+      <div class="eyebrow">YOUR PERSONAL SPACE</div>
+      <h1>Build your<br><span>portfolio.</span></h1>
+      <p class="muted intro">Add your details and see your personal website update instantly.</p>
+
+      <section class="form-section">
+        <h2><span>01</span> Profile</h2>
+        <label>Full name<input id="name" placeholder="e.g. Priyanshu Kumar"></label>
+        <label>Professional title<input id="role" placeholder="e.g. Student • Creator • Designer"></label>
+        <label>Short introduction<textarea id="bio" rows="3" placeholder="Write a few lines about yourself..."></textarea></label>
+        <label>Profile photo<input id="photo" type="file" accept="image/*"></label>
+      </section>
+
+      <section class="form-section">
+        <h2><span>02</span> About & skills</h2>
+        <label>About me<textarea id="about" rows="4" placeholder="Tell visitors more about yourself..."></textarea></label>
+        <label>Skills <small>Separate skills with commas</small><input id="skills" placeholder="HTML, Design, Communication"></label>
+        <label>Education<input id="education" placeholder="e.g. B.Sc. — Your College"></label>
+      </section>
+
+      <section class="form-section">
+        <h2><span>03</span> Links & contact</h2>
+        <label>Email<input id="email" type="email" placeholder="you@example.com"></label>
+        <label>Instagram URL<input id="instagram" placeholder="https://instagram.com/username"></label>
+        <label>YouTube URL<input id="youtube" placeholder="https://youtube.com/@channel"></label>
+        <label>LinkedIn URL<input id="linkedin" placeholder="https://linkedin.com/in/username"></label>
+      </section>
+
+      <section class="form-section">
+        <h2><span>04</span> Projects</h2>
+        <label>Project 1 title<input id="project1" placeholder="My first project"></label>
+        <label>Project 1 description<textarea id="project1desc" rows="2" placeholder="What did you create?"></textarea></label>
+        <label>Project 2 title<input id="project2" placeholder="Another project"></label>
+        <label>Project 2 description<textarea id="project2desc" rows="2" placeholder="A short description"></textarea></label>
+      </section>
+      <p class="privacy-note">🔒 Your information stays in this browser. This starter version does not upload data to a server.</p>
+    </aside>
+
+    <section class="preview-wrap">
+      <div class="preview-label"><span class="live-dot"></span> LIVE PREVIEW <span class="preview-hint">Changes appear automatically</span></div>
+      <article class="portfolio" id="portfolio">
+        <nav class="portfolio-nav"><span class="nav-logo">PORTFOLIO<span>.</span></span><a href="#contact">LET'S TALK ↗</a></nav>
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="pill"><span class="live-dot"></span> AVAILABLE FOR OPPORTUNITIES</div>
+            <p class="hero-kicker">HELLO, I'M</p>
+            <h2 id="previewName">Your Name<span>.</span></h2>
+            <h3 id="previewRole">Your title goes here</h3>
+            <p class="hero-bio" id="previewBio">A short introduction about you will appear here. Tell the world what you do and what makes you unique.</p>
+            <a class="cta" href="#contact">GET IN TOUCH <span>↗</span></a>
+          </div>
+          <div class="avatar-frame"><img id="previewPhoto" alt="Profile portrait" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&auto=format&fit=crop&q=80"><div class="avatar-caption">A LITTLE ABOUT ME</div></div>
+          <div class="hero-number">01 <span>/ INTRO</span></div>
+        </div>
+        <section class="preview-section about-section" id="about">
+          <div class="section-tag">01 / ABOUT</div><div><h3>Curious mind.<br><em>Creative spirit.</em></h3><p id="previewAbout">Use this space to tell your story, share what motivates you, and explain what you are passionate about.</p><div class="education" id="previewEducation">EDUCATION · Add your education</div></div>
+        </section>
+        <section class="preview-section skills-section">
+          <div class="section-tag">02 / EXPERTISE</div><div><h3>Things I <em>work with.</em></h3><div class="skill-list" id="previewSkills"><span>Creativity</span><span>Communication</span><span>Problem solving</span></div></div>
+        </section>
+        <section class="preview-section projects-section">
+          <div class="section-tag">03 / SELECTED WORK</div><div><h3>Made with <em>purpose.</em></h3><div class="project-grid" id="previewProjects"><div class="project-card"><span>01</span><h4>Your first project</h4><p>Your project description will show here.</p></div><div class="project-card"><span>02</span><h4>Your second project</h4><p>Add a short description of your work.</p></div></div></div>
+        </section>
+        <footer id="contact"><div class="section-tag">04 / CONTACT</div><div><h3>Have a good idea?<br><em>Let's make it happen.</em></h3><a class="email-link" id="previewEmail" href="mailto:hello@example.com">hello@example.com ↗</a><div class="socials" id="previewSocials"></div><p class="copyright">© <span id="year"></span> <span id="footerName">Your Name</span>. Made with intention.</p></div></footer>
+      </article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
